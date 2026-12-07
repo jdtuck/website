@@ -9,7 +9,7 @@ K. Goode, **J. D. Tucker**, D. Ries, and H. Hofmann, "Explainable Machine Learni
 
 **J. D. Tucker**, G. Collins, G. Huerta, and J. L. Brown, "Elastic Multi-Fidelity Bayesian Model Calibration," *SIAM/ASA Journal on Uncertainty Quantification*, submitted, 2026. [arXiv](https://arxiv.org/abs/2609.27174)
 
-G. Collins, G. Huerta, **J. D. Tucker**, and K. Rumsey, "A Review of Bayesian Surrogate Modeling for High-Dimensional Computer Simulations," *WIREs Computational Statistics*, submitted, 2026. [arXiv](https://arxiv.org/abs/2610.31870)
+G. Collins, G. Huerta, **J. D. Tucker**, and K. Rumsey, "A Review of Bayesian Surrogate Modeling for High-Dimensional Computer Simulations," *WIREs Computational Statistics*, accepted, 2026. [arXiv](https://arxiv.org/abs/2610.31870)
 
 N. Winovich, L. Moynihan, O. Abdelrahman, R. West, S. Dauphin, **J. D. Tucker**, G. Huerta, K. Potter, R. Forrest, C. Phillips, and M. Ebeida, "VoroClust: Scalable Clustering for Remote Sensing," *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing*, vol. 19, pp. 15071-15089, 2026, doi: 10.1109/JSTARS.2026.3686609. [PDF](Papers/Winovich_JSTARS_26.pdf)
 
