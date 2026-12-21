@@ -24,15 +24,15 @@ Elastic Functional Data Analysis, Statistical Shape Analysis, Bayesian Model Cal
 **Senior project:** Magnetic Spin Wave Detection and Localization
 
 ### Experience
-**Visiting Associate Professor** (Starting January 2027)\
-Colorado State University\
-Department of Statistics\
-Fort Collins, CO
-
 **Distinguished Member of Technical Staff** (2022-Present)\
 Sandia National Laboratories\
 Statistical Sciences\
 Albuquerque, NM
+
+**Visiting Associate Professor** (Starting January 2027)\
+Colorado State University\
+Department of Statistics\
+Fort Collins, CO
 
 **Adjunct Faculty** (2020-Present)\
 University of Illinois\
