@@ -25,9 +25,9 @@ Elastic Functional Data Analysis, Statistical Shape Analysis, Bayesian Model Cal
 
 ### Experience
 **Visiting Associate Professor** (Starting January 2027)\
-University of Illinois\
+Colorado State University\
 Department of Statistics\
-Champaign, IL
+Fort Collins, CO
 
 **Distinguished Member of Technical Staff** (2022-Present)\
 Sandia National Laboratories\
