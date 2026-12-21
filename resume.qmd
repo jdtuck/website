@@ -24,6 +24,11 @@ Elastic Functional Data Analysis, Statistical Shape Analysis, Bayesian Model Cal
 **Senior project:** Magnetic Spin Wave Detection and Localization
 
 ### Experience
+**Visiting Associate Professor** (Starting January 2027)\
+University of Illinois\
+Department of Statistics\
+Champaign, IL
+
 **Distinguished Member of Technical Staff** (2022-Present)\
 Sandia National Laboratories\
 Statistical Sciences\
